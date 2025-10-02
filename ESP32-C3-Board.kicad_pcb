@@ -2370,7 +2370,7 @@
 			(uuid "ac312b17-6cd6-4142-972f-0d3f443709f2")
 		)
 		(fp_line
-			(start -1 -0.500001)
+			(start -1 -0.500002)
 			(end -0.5 -1)
 			(stroke
 				(width 0.1)
@@ -2381,7 +2381,7 @@
 		)
 		(fp_line
 			(start -1 1)
-			(end -1 -0.500001)
+			(end -1 -0.500002)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2566,7 +2566,7 @@
 		)
 		(fp_line
 			(start -1 -0.5)
-			(end -0.500001 -1)
+			(end -0.500002 -1)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -2575,7 +2575,7 @@
 			(uuid "8e0f5ad5-f030-4fdb-9e6b-6bc7b1ccbbdd")
 		)
 		(fp_line
-			(start -0.500001 -1)
+			(start -0.500002 -1)
 			(end 1 -1)
 			(stroke
 				(width 0.1)
@@ -2740,7 +2740,7 @@
 			(uuid "2b88290e-556e-4afa-a69d-a6afa198c411")
 		)
 		(fp_line
-			(start -1 -0.500001)
+			(start -1 -0.500002)
 			(end -0.5 -1)
 			(stroke
 				(width 0.1)
@@ -2751,7 +2751,7 @@
 		)
 		(fp_line
 			(start -1 1)
-			(end -1 -0.500001)
+			(end -1 -0.500002)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -3861,7 +3861,7 @@
 		)
 		(fp_line
 			(start -1 -0.5)
-			(end -0.500001 -1)
+			(end -0.500002 -1)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -3870,7 +3870,7 @@
 			(uuid "31e711d1-8a0a-4aaa-be27-dcf553c30798")
 		)
 		(fp_line
-			(start -0.500001 -1)
+			(start -0.500002 -1)
 			(end 1 -1)
 			(stroke
 				(width 0.1)
@@ -6316,7 +6316,7 @@
 				)
 			)
 		)
-		(property "Value" "6n2"
+		(property "Value" "2n2"
 			(at 0 1.17 135)
 			(layer "F.Fab")
 			(uuid "6a03c1bd-ab84-4d37-b3da-47c00ab35bff")

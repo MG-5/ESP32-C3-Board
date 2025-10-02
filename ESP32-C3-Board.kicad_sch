@@ -13599,7 +13599,7 @@
 				)
 			)
 		)
-		(property "Value" "6n2"
+		(property "Value" "2n2"
 			(at 228.6 87.63 90)
 			(effects
 				(font
